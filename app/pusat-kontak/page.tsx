@@ -215,7 +215,7 @@ ${formData.message}
 
                   <div className="mt-2 space-y-2 text-[13px]">
                     <a
-                      href="https://www.instagram.com/proxinet/"
+                      href="https://www.instagram.com/proxinet.official"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="block text-slate-500 transition-colors hover:text-blue-600"
@@ -224,7 +224,7 @@ ${formData.message}
                     </a>
 
                     <a
-                      href="https://www.facebook.com/"
+                      href="https://www.facebook.com/proxinet.official"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="block text-slate-500 transition-colors hover:text-blue-600"
