@@ -63,7 +63,7 @@ const products = [
 
 const statistics = [
   { value: 10, label: "Provinsi" },
-  { value: 26, label: "Kota/Kabupaten" },
+  { value: 27, label: "Kota/Kabupaten" },
   { value: 2150, label: "Kelurahan" },
   { value: 132, label: "Mitra" },
 ];
