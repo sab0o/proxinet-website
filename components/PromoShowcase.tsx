@@ -9,18 +9,18 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 const promos = [
   {
     image: "/images/promo1.png",
-    button: "Lihat Paket",
+    button: "Lihat Selengkapnya",
     href: "/produk",
   },
   {
     image: "/images/promo2.png",
-    button: "Lihat Layanan",
-    href: "/produk/business-education",
+    button: "Lihat Selengkapnya",
+    href: "/produk",
   },
   {
-    image: "/images/promo2.png",
-    button: "Jadi Mitra",
-    href: "/produk/mitra",
+    image: "/images/promo3.png",
+    button: "Lihat Selengkapnya",
+    href: "/produk",
   },
 ];
 
